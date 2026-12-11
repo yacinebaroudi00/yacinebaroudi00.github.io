@@ -1,487 +1,292 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 
 <head>
-    <meta charset="utf-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta name="description"
-          content="Portfolio de Baroudi Yacine - Contact">
+          content="Contacter Yacine Baroudi, étudiant en BTS SIO SISR.">
 
-    <meta name="author"
-          content="Baroudi Yacine">
+    <title>Contact | Yacine Baroudi</title>
 
-    <title>Portfolio - Contact</title>
+    <link rel="icon" href="assets/favicon.ico">
 
-    <link rel="icon"
-          type="image/x-icon"
-          href="assets/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <!-- Google Font -->
-    <link rel="preconnect"
-          href="https://fonts.googleapis.com">
-
-    <link rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
           rel="stylesheet">
 
-    <!-- Bootstrap Icons -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css"
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
           rel="stylesheet">
 
-    <!-- CSS principal -->
-    <link href="css/styles.css"
-          rel="stylesheet">
-
-    <!-- CSS futuriste Contact -->
-    <link href="css/contact.css"
-          rel="stylesheet">
+    <link rel="stylesheet" href="css/contact.css">
 </head>
-
 
 <body class="contact-page">
 
-    <!-- ================================= -->
-    <!-- ARRIÈRE-PLAN FUTURISTE -->
-    <!-- ================================= -->
+    <!-- NAVIGATION -->
 
-    <div class="background-glow glow-one"></div>
-    <div class="background-glow glow-two"></div>
-    <div class="background-grid"></div>
+    <header class="header">
 
+        <nav class="navigation container">
 
-    <main class="flex-shrink-0">
+            <a href="index.html" class="logo">
+                Yacine<span>.</span>
+            </a>
 
-        <!-- ================================= -->
-        <!-- NAVBAR -->
-        <!-- ================================= -->
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Ouvrir le menu"
+                    aria-controls="navMenu"
+                    aria-expanded="false">
 
-        <nav class="navbar navbar-expand-lg navbar-light bg-white py-3">
+                <i class="bi bi-list"></i>
 
-            <div class="container px-5">
+            </button>
 
-                <a class="navbar-brand"
-                   href="index.html">
+            <ul class="nav-menu" id="navMenu">
 
-                    <span class="fw-bolder text-primary">
-                        Portfolio Baroudi Yacine
-                    </span>
+                <li><a href="index.html">Accueil</a></li>
 
-                </a>
+                <li><a href="resume.html">Parcours</a></li>
 
+                <li><a href="projects.html">Projets</a></li>
 
-                <button class="navbar-toggler"
-                        type="button"
-                        data-bs-toggle="collapse"
-                        data-bs-target="#navbarSupportedContent"
-                        aria-controls="navbarSupportedContent"
-                        aria-expanded="false"
-                        aria-label="Menu">
+                <li>
+                    <a href="veilletechnologique.html">
+                        Veille technologique
+                    </a>
+                </li>
 
-                    <span class="navbar-toggler-icon"></span>
+                <li>
+                    <a href="contact.html"
+                       class="active nav-contact"
+                       aria-current="page">
+                        Contact
+                    </a>
+                </li>
 
-                </button>
-
-
-                <div class="collapse navbar-collapse"
-                     id="navbarSupportedContent">
-
-                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 small fw-bolder">
-
-                        <li class="nav-item">
-                            <a class="nav-link"
-                               href="index.html">
-                                Accueil
-                            </a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link"
-                               href="resume.html">
-                                Parcours
-                            </a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link"
-                               href="projects.html">
-                                Projets
-                            </a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link active"
-                               href="contact.html">
-                                Contact
-                            </a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link"
-                               href="veilletechnologique.html">
-                                Veille technologique
-                            </a>
-                        </li>
-
-                    </ul>
-
-                </div>
-
-            </div>
+            </ul>
 
         </nav>
 
+    </header>
 
-        <!-- ================================= -->
-        <!-- SECTION CONTACT -->
-        <!-- ================================= -->
+
+    <main>
+
+        <!-- PRÉSENTATION -->
+
+        <section class="contact-hero">
+
+            <div class="container">
+
+                <div class="contact-badge">
+                    <span class="status-dot"></span>
+                    Ouvert aux opportunités
+                </div>
+
+                <h1>Restons en <span>contact.</span></h1>
+
+                <p>
+                    Une question concernant mon parcours,
+                    mes projets ou une opportunité professionnelle ?
+                    N'hésitez pas à me contacter.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
 
         <section class="contact-section">
 
-            <div class="container px-5">
+            <div class="container contact-grid">
 
 
-                <!-- ================================= -->
-                <!-- EN-TÊTE -->
-                <!-- ================================= -->
+                <!-- INFORMATIONS -->
 
-                <div class="contact-header">
+                <aside class="contact-information">
 
-                    <div class="contact-badge">
+                    <span class="section-label">
+                        01 / MES COORDONNÉES
+                    </span>
 
-                        <span class="status-dot"></span>
+                    <h2>Échangeons ensemble.</h2>
 
-                        CONTACT — DISPONIBLE
+                    <p class="description">
+                        Vous pouvez me joindre directement
+                        ou utiliser le formulaire de contact.
+                    </p>
+
+
+                    <!-- EMAIL -->
+
+                    <a href="mailto:yacinebaroudi.ecole@gmail.com"
+                       class="info-card">
+
+                        <div class="info-icon">
+                            <i class="bi bi-envelope"></i>
+                        </div>
+
+                        <div class="info-content">
+
+                            <span>Adresse e-mail</span>
+
+                            <strong>
+                                yacinebaroudi.ecole@gmail.com
+                            </strong>
+
+                        </div>
+
+                        <i class="bi bi-arrow-up-right info-arrow"></i>
+
+                    </a>
+
+
+                    <!-- TÉLÉPHONE -->
+
+                    <a href="tel:+33670190969"
+                       class="info-card">
+
+                        <div class="info-icon">
+                            <i class="bi bi-telephone"></i>
+                        </div>
+
+                        <div class="info-content">
+
+                            <span>Téléphone</span>
+
+                            <strong>06 70 19 09 69</strong>
+
+                        </div>
+
+                        <i class="bi bi-arrow-up-right info-arrow"></i>
+
+                    </a>
+
+
+                    <!-- LOCALISATION -->
+
+                    <div class="info-card">
+
+                        <div class="info-icon">
+                            <i class="bi bi-geo-alt"></i>
+                        </div>
+
+                        <div class="info-content">
+
+                            <span>Localisation</span>
+
+                            <strong>France</strong>
+
+                        </div>
 
                     </div>
 
 
-                    <div class="contact-line"></div>
+                    <!-- GITHUB -->
+
+                    <a href="https://github.com/yacinebaroudi00"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="info-card">
+
+                        <div class="info-icon purple">
+                            <i class="bi bi-github"></i>
+                        </div>
+
+                        <div class="info-content">
+
+                            <span>GitHub</span>
+
+                            <strong>yacinebaroudi00</strong>
+
+                        </div>
+
+                        <i class="bi bi-arrow-up-right info-arrow"></i>
+
+                    </a>
 
 
-                    <p class="contact-intro">
-                        Une question, un projet, un stage ou une opportunité ?
-                    </p>
+                    <!-- CV -->
+
+                    <div class="cv-card">
+
+                        <div class="cv-icon">
+                            <i class="bi bi-file-earmark-person"></i>
+                        </div>
+
+                        <h3>Mon curriculum vitae</h3>
+
+                        <p>
+                            Retrouvez mon parcours, mes formations
+                            et mes expériences professionnelles.
+                        </p>
+
+                        <a href="CV/CVYACINE.pdf"
+                           class="button button-secondary"
+                           download>
+
+                            <i class="bi bi-download"></i>
+
+                            Télécharger mon CV
+
+                        </a>
+
+                    </div>
+
+                </aside>
 
 
-                    <h1>
+                <!-- FORMULAIRE -->
 
-                        Parlons de votre
-                        <span>projet.</span>
+                <div class="contact-form-card">
 
-                    </h1>
+                    <span class="section-label">
+                        02 / FORMULAIRE DE CONTACT
+                    </span>
 
+                    <h2>Envoyer un message</h2>
 
-                    <p class="contact-description">
-
-                        N'hésitez pas à me contacter.
+                    <p class="description">
+                        Remplissez le formulaire ci-dessous.
                         Je vous répondrai dès que possible.
-
                     </p>
 
-                </div>
+                    <form id="contactForm"
+                          action="https://formsubmit.co/ajax/yacinebaroudi.ecole@gmail.com"
+                          method="POST">
 
+                        <input type="hidden"
+                               name="_subject"
+                               value="Nouveau message depuis mon portfolio">
 
-                <!-- ================================= -->
-                <!-- GRILLE PRINCIPALE -->
-                <!-- ================================= -->
+                        <input type="hidden"
+                               name="_template"
+                               value="table">
 
-                <div class="contact-grid">
+                        <input type="text"
+                               name="_honey"
+                               tabindex="-1"
+                               autocomplete="off"
+                               hidden>
 
 
-                    <!-- ================================= -->
-                    <!-- INFORMATIONS -->
-                    <!-- ================================= -->
+                        <!-- NOM ET EMAIL -->
 
-                    <div class="contact-information">
-
-
-                        <div class="section-mini-title">
-
-                            <span>// 01</span>
-
-                            MES INFORMATIONS
-
-                        </div>
-
-
-                        <!-- EMAIL -->
-
-                        <a href="mailto:yacinebaroudi.ecole@gmail.com"
-                           class="contact-info-card">
-
-                            <div class="info-icon">
-
-                                <i class="bi bi-envelope-fill"></i>
-
-                            </div>
-
-
-                            <div class="info-content">
-
-                                <span class="info-label">
-                                    EMAIL
-                                </span>
-
-                                <strong>
-                                    yacinebaroudi.ecole@gmail.com
-                                </strong>
-
-                            </div>
-
-
-                            <i class="bi bi-arrow-up-right info-arrow"></i>
-
-                        </a>
-
-
-                        <!-- TÉLÉPHONE -->
-
-                        <a href="tel:+33670190969"
-                           class="contact-info-card">
-
-                            <div class="info-icon">
-
-                                <i class="bi bi-telephone-fill"></i>
-
-                            </div>
-
-
-                            <div class="info-content">
-
-                                <span class="info-label">
-                                    TÉLÉPHONE
-                                </span>
-
-                                <strong>
-                                    06 70 19 09 69
-                                </strong>
-
-                            </div>
-
-
-                            <i class="bi bi-arrow-up-right info-arrow"></i>
-
-                        </a>
-
-
-                        <!-- LOCALISATION -->
-
-                        <div class="contact-info-card">
-
-                            <div class="info-icon">
-
-                                <i class="bi bi-geo-alt-fill"></i>
-
-                            </div>
-
-
-                            <div class="info-content">
-
-                                <span class="info-label">
-                                    LOCALISATION
-                                </span>
-
-                                <strong>
-                                    France
-                                </strong>
-
-                            </div>
-
-
-                            <i class="bi bi-globe2 info-arrow"></i>
-
-                        </div>
-
-
-                        <!-- DISPONIBILITÉ -->
-
-                        <div class="availability-card">
-
-                            <div class="availability-icon">
-
-                                <i class="bi bi-lightning-charge-fill"></i>
-
-                            </div>
-
-
-                            <div>
-
-                                <span class="info-label">
-                                    DISPONIBILITÉ
-                                </span>
-
-                                <strong>
-                                    Ouvert aux opportunités
-                                </strong>
-
-                                <p>
-                                    Stage · Projet · Collaboration
-                                </p>
-
-                            </div>
-
-
-                            <span class="availability-dot"></span>
-
-                        </div>
-
-
-                        <!-- ================================= -->
-                        <!-- RÉSEAUX -->
-                        <!-- ================================= -->
-
-                        <div class="social-area">
-
-                            <div class="section-mini-title">
-
-                                <span>// 02</span>
-
-                                RÉSEAUX
-
-                            </div>
-
-
-                            <div class="social-links">
-
-
-                                <a href="#"
-                                   class="social-link"
-                                   aria-label="LinkedIn">
-
-                                    <i class="bi bi-linkedin"></i>
-
-                                </a>
-
-
-                                <a href="#"
-                                   class="social-link"
-                                   aria-label="GitHub">
-
-                                    <i class="bi bi-github"></i>
-
-                                </a>
-
-
-                                <a href="mailto:yacinebaroudi.ecole@gmail.com"
-                                   class="social-link"
-                                   aria-label="Email">
-
-                                    <i class="bi bi-envelope-fill"></i>
-
-                                </a>
-
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-
-                    <!-- ================================= -->
-                    <!-- FORMULAIRE -->
-                    <!-- ================================= -->
-
-                    <div class="contact-form-card">
-
-
-                        <div class="form-top">
-
-                            <span class="form-number">
-                                FORM_01
-                            </span>
-
-
-                            <span class="secure">
-
-                                <i class="bi bi-shield-check"></i>
-
-                                FORMULAIRE SÉCURISÉ
-
-                            </span>
-
-                        </div>
-
-
-                        <!-- TITRE FORMULAIRE -->
-
-                        <div class="form-heading">
-
-                            <div class="form-icon">
-
-                                <i class="bi bi-send-fill"></i>
-
-                            </div>
-
-
-                            <div>
-
-                                <span class="form-kicker">
-                                    TRANSMISSION
-                                </span>
-
-                                <h2>
-                                    ENVOYER UN MESSAGE
-                                </h2>
-
-                            </div>
-
-                        </div>
-
-
-                        <!-- ================================= -->
-                        <!-- FORMULAIRE FORMSubmit -->
-                        <!-- ================================= -->
-
-                        <form class="contact-form"
-                              id="contactForm"
-                              action="https://formsubmit.co/ajax/yacinebaroudi.ecole@gmail.com"
-                              method="POST">
-
-
-                            <!-- Sujet du mail reçu -->
-
-                            <input type="hidden"
-                                   name="_subject"
-                                   value="📩 Nouveau message depuis mon portfolio">
-
-
-                            <!-- Mise en forme du mail -->
-
-                            <input type="hidden"
-                                   name="_template"
-                                   value="table">
-
-
-                            <!-- Anti-spam -->
-
-                            <input type="text"
-                                   name="_honey"
-                                   tabindex="-1"
-                                   autocomplete="off"
-                                   style="display:none;">
-
-
-                            <!-- ================================= -->
-                            <!-- NOM -->
-                            <!-- ================================= -->
+                        <div class="form-row">
 
                             <div class="form-group">
 
                                 <label for="name">
-
-                                    <i class="bi bi-person-fill"></i>
-
-                                    Nom complet
-
+                                    Nom complet *
                                 </label>
-
 
                                 <input type="text"
                                        id="name"
@@ -492,245 +297,139 @@
 
                             </div>
 
-
-                            <!-- ================================= -->
-                            <!-- EMAIL -->
-                            <!-- ================================= -->
-
                             <div class="form-group">
 
                                 <label for="email">
-
-                                    <i class="bi bi-envelope-fill"></i>
-
-                                    Adresse email
-
+                                    Adresse e-mail *
                                 </label>
-
 
                                 <input type="email"
                                        id="email"
                                        name="email"
-                                       placeholder="exemple@email.com"
+                                       placeholder="Votre e-mail"
                                        autocomplete="email"
                                        required>
 
                             </div>
 
+                        </div>
 
-                            <!-- ================================= -->
-                            <!-- TÉLÉPHONE -->
-                            <!-- ================================= -->
 
-                            <div class="form-group">
+                        <!-- TÉLÉPHONE -->
 
-                                <label for="phone">
+                        <div class="form-group">
 
-                                    <i class="bi bi-telephone-fill"></i>
-
-                                    Numéro de téléphone
-
-                                </label>
-
-
-                                <input type="tel"
-                                       id="phone"
-                                       name="phone"
-                                       placeholder="06 00 00 00 00"
-                                       autocomplete="tel">
-
-                            </div>
-
-
-                            <!-- ================================= -->
-                            <!-- SUJET -->
-                            <!-- ================================= -->
-
-                            <div class="form-group">
-
-                                <label for="subject">
-
-                                    <i class="bi bi-chat-left-text-fill"></i>
-
-                                    Sujet
-
-                                </label>
-
-
-                                <select id="subject"
-                                        name="subject"
-                                        required>
-
-                                    <option value=""
-                                            selected
-                                            disabled>
-
-                                        Choisissez un sujet
-
-                                    </option>
-
-
-                                    <option value="Question concernant le portfolio">
-
-                                        Question concernant le portfolio
-
-                                    </option>
-
-
-                                    <option value="Projet">
-
-                                        Projet
-
-                                    </option>
-
-
-                                    <option value="Stage">
-
-                                        Stage
-
-                                    </option>
-
-
-                                    <option value="Opportunité professionnelle">
-
-                                        Opportunité professionnelle
-
-                                    </option>
-
-
-                                    <option value="Autre">
-
-                                        Autre
-
-                                    </option>
-
-                                </select>
-
-                            </div>
-
-
-                            <!-- ================================= -->
-                            <!-- MESSAGE -->
-                            <!-- ================================= -->
-
-                            <div class="form-group">
-
-                                <label for="message">
-
-                                    <i class="bi bi-chat-square-text-fill"></i>
-
-                                    Message
-
-                                </label>
-
-
-                                <textarea id="message"
-                                          name="message"
-                                          rows="6"
-                                          placeholder="Écrivez votre message ici..."
-                                          required></textarea>
-
-                            </div>
-
-
-                            <!-- ================================= -->
-                            <!-- CONSENTEMENT -->
-                            <!-- ================================= -->
-
-                            <label class="privacy-checkbox">
-
-                                <input type="checkbox"
-                                       name="consent"
-                                       value="Oui"
-                                       required>
-
-
-                                <span class="custom-checkbox"></span>
-
-
-                                <span>
-
-                                    J'accepte que mes informations soient
-                                    utilisées uniquement afin de répondre
-                                    à ma demande.
-
-                                </span>
-
+                            <label for="phone">
+                                Téléphone (facultatif)
                             </label>
 
-
-                            <!-- ================================= -->
-                            <!-- BOUTON ENVOYER -->
-                            <!-- ================================= -->
-
-                            <button type="submit"
-                                    class="contact-submit"
-                                    id="contactSubmit">
-
-                                <span>
-                                    Envoyer le message
-                                </span>
-
-                                <i class="bi bi-send-fill"></i>
-
-                            </button>
-
-
-                            <!-- ================================= -->
-                            <!-- RETOUR ENVOI -->
-                            <!-- ================================= -->
-
-                            <div class="form-status"
-                                 id="formStatus"
-                                 role="status"
-                                 aria-live="polite">
-                            </div>
-
-
-                        </form>
-
-                    </div>
-
-                </div>
-
-
-                <!-- ================================= -->
-                <!-- BLOC FINAL -->
-                <!-- ================================= -->
-
-                <div class="contact-bottom">
-
-                    <div class="contact-bottom-card">
-
-
-                        <span class="bottom-emoji">
-                            🚀
-                        </span>
-
-
-                        <div>
-
-                            <span class="bottom-kicker">
-                                PRÊT À ÉCHANGER ?
-                            </span>
-
-
-                            <strong>
-                                Construisons quelque chose ensemble.
-                            </strong>
+                            <input type="tel"
+                                   id="phone"
+                                   name="phone"
+                                   placeholder="06 00 00 00 00"
+                                   autocomplete="tel">
 
                         </div>
 
 
-                        <a href="mailto:yacinebaroudi.ecole@gmail.com"
-                           class="bottom-link">
+                        <!-- SUJET -->
 
-                            <i class="bi bi-arrow-up-right"></i>
+                        <div class="form-group">
 
-                        </a>
+                            <label for="subject">
+                                Sujet *
+                            </label>
+
+                            <select id="subject"
+                                    name="subject"
+                                    required>
+
+                                <option value="" selected disabled>
+                                    Choisissez un sujet
+                                </option>
+
+                                <option value="Portfolio">
+                                    Question concernant le portfolio
+                                </option>
+
+                                <option value="Projet">
+                                    Projet
+                                </option>
+
+                                <option value="Stage">
+                                    Stage
+                                </option>
+
+                                <option value="Opportunité professionnelle">
+                                    Opportunité professionnelle
+                                </option>
+
+                                <option value="Autre">
+                                    Autre
+                                </option>
+
+                            </select>
+
+                        </div>
 
 
-                    </div>
+                        <!-- MESSAGE -->
+
+                        <div class="form-group">
+
+                            <label for="message">
+                                Votre message *
+                            </label>
+
+                            <textarea id="message"
+                                      name="message"
+                                      rows="6"
+                                      placeholder="Écrivez votre message ici..."
+                                      required></textarea>
+
+                        </div>
+
+
+                        <!-- CONSENTEMENT -->
+
+                        <label class="privacy-checkbox">
+
+                            <input type="checkbox"
+                                   name="consent"
+                                   value="Oui"
+                                   required>
+
+                            <span>
+                                J'accepte que mes informations soient
+                                utilisées pour répondre à ma demande
+                                et transmises via FormSubmit.
+                            </span>
+
+                        </label>
+
+                        <p class="required-note">
+                            * Champs obligatoires
+                        </p>
+
+
+                        <!-- ENVOYER -->
+
+                        <button type="submit"
+                                class="button button-primary contact-submit"
+                                id="contactSubmit">
+
+                            Envoyer le message
+
+                            <i class="bi bi-send"></i>
+
+                        </button>
+
+                        <div id="formStatus"
+                             class="form-status"
+                             role="status"
+                             aria-live="polite"></div>
+
+                    </form>
 
                 </div>
 
@@ -741,144 +440,133 @@
     </main>
 
 
-    <!-- ================================= -->
-    <!-- BOOTSTRAP JAVASCRIPT -->
-    <!-- ================================= -->
+    <!-- FOOTER -->
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div>
+
+                <a href="index.html" class="logo">
+                    Yacine<span>.</span>
+                </a>
+
+                <p>BTS SIO SISR — Portfolio étudiant</p>
+
+            </div>
+
+            <p>© 2026 Yacine Baroudi</p>
+
+            <a href="https://github.com/yacinebaroudi00"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="GitHub">
+
+                <i class="bi bi-github"></i>
+
+            </a>
+
+        </div>
+
+    </footer>
 
 
-    <!-- ================================= -->
-    <!-- JAVASCRIPT DU FORMULAIRE -->
-    <!-- ================================= -->
+    <!-- JAVASCRIPT -->
 
     <script>
 
+        // Menu mobile
+
+        const menuToggle = document.getElementById("menuToggle");
+        const navMenu = document.getElementById("navMenu");
+
+        menuToggle.addEventListener("click", () => {
+
+            const isOpen = navMenu.classList.toggle("open");
+
+            menuToggle.setAttribute("aria-expanded", isOpen);
+
+            menuToggle.setAttribute(
+                "aria-label",
+                isOpen ? "Fermer le menu" : "Ouvrir le menu"
+            );
+
+            menuToggle.innerHTML = isOpen
+                ? '<i class="bi bi-x-lg"></i>'
+                : '<i class="bi bi-list"></i>';
+
+        });
+
+
+        // Formulaire de contact
+
         const form = document.getElementById("contactForm");
+        const submitButton = document.getElementById("contactSubmit");
+        const statusMessage = document.getElementById("formStatus");
 
-        const submitButton =
-            document.getElementById("contactSubmit");
-
-        const statusMessage =
-            document.getElementById("formStatus");
-
-
-        form.addEventListener("submit", async function (event) {
+        form.addEventListener("submit", async (event) => {
 
             event.preventDefault();
 
-
-            /* Désactivation du bouton */
-
             submitButton.disabled = true;
 
+            const originalButton = submitButton.innerHTML;
 
-            /* Sauvegarde du bouton */
+            submitButton.innerHTML =
+                'Envoi en cours... <i class="bi bi-arrow-repeat"></i>';
 
-            const originalButtonHTML =
-                submitButton.innerHTML;
-
-
-            /* Animation d'envoi */
-
-            submitButton.innerHTML = `
-                <span>Envoi en cours...</span>
-                <i class="bi bi-arrow-repeat"></i>
-            `;
-
-
-            statusMessage.textContent =
-                "Transmission du message...";
-
-
-            statusMessage.className =
-                "form-status loading";
-
-
-            /* Récupération des données */
-
-            const formData =
-                new FormData(form);
-
-
-            const data =
-                Object.fromEntries(formData.entries());
-
+            statusMessage.textContent = "Envoi du message...";
+            statusMessage.className = "form-status loading";
 
             try {
 
-                /* Envoi vers FormSubmit */
-
-                const response = await fetch(
-                    "https://formsubmit.co/ajax/yacinebaroudi.ecole@gmail.com",
-                    {
-                        method: "POST",
-
-                        headers: {
-                            "Content-Type": "application/json",
-                            "Accept": "application/json"
-                        },
-
-                        body: JSON.stringify(data)
-                    }
+                const data = Object.fromEntries(
+                    new FormData(form).entries()
                 );
 
+                const response = await fetch(form.action, {
 
-                const result =
-                    await response.json();
+                    method: "POST",
 
+                    headers: {
+                        "Content-Type": "application/json",
+                        "Accept": "application/json"
+                    },
 
-                /* Vérification */
+                    body: JSON.stringify(data)
+
+                });
+
+                const result = await response.json();
 
                 if (
                     !response.ok ||
-                    result.success === false
+                    String(result.success) !== "true"
                 ) {
-
-                    throw new Error(
-                        "Erreur lors de l'envoi"
-                    );
-
+                    throw new Error("Échec de l'envoi");
                 }
 
-
-                /* Succès */
-
                 statusMessage.textContent =
-                    "✅ Message envoyé avec succès ! Je vous répondrai rapidement.";
+                    "Message envoyé avec succès. Merci pour votre message !";
 
-
-                statusMessage.className =
-                    "form-status success";
-
-
-                /* Réinitialisation */
+                statusMessage.className = "form-status success";
 
                 form.reset();
 
-
             } catch (error) {
 
-                console.error(error);
-
-
                 statusMessage.textContent =
-                    "❌ Impossible d'envoyer le message. Vérifiez votre connexion puis réessayez.";
+                    "Impossible d'envoyer le message. Réessayez ou contactez-moi directement par e-mail.";
 
+                statusMessage.className = "form-status error";
 
-                statusMessage.className =
-                    "form-status error";
+            } finally {
+
+                submitButton.disabled = false;
+                submitButton.innerHTML = originalButton;
 
             }
-
-
-            /* Réactivation du bouton */
-
-            submitButton.disabled = false;
-
-
-            submitButton.innerHTML =
-                originalButtonHTML;
 
         });
 

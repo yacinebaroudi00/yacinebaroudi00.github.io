@@ -1,3 +1,5 @@
+
+<!DOCTYPE html>
 <html lang="fr">
 
     <head>
@@ -8,7 +10,7 @@
               content="width=device-width, initial-scale=1, shrink-to-fit=no" />
 
         <meta name="description"
-              content="Projets de deuxième année - BTS SIO SISR" />
+              content="Projets de deuxième année - BTS SIO SISR - Baroudi Yacine" />
 
         <title>Portfolio - Projets 2ème année</title>
 
@@ -62,7 +64,10 @@
                         class="navbar-toggler"
                         type="button"
                         data-bs-toggle="collapse"
-                        data-bs-target="#navbarSupportedContent">
+                        data-bs-target="#navbarSupportedContent"
+                        aria-controls="navbarSupportedContent"
+                        aria-expanded="false"
+                        aria-label="Ouvrir le menu">
 
                         <span class="navbar-toggler-icon"></span>
 
@@ -75,22 +80,26 @@
                         <ul class="navbar-nav ms-auto mb-2 mb-lg-0 small fw-bolder">
 
                             <li class="nav-item">
+
                                 <a class="nav-link"
                                    href="index.html">
                                     Accueil
                                 </a>
+
                             </li>
 
 
                             <li class="nav-item">
+
                                 <a class="nav-link"
                                    href="resume.html">
                                     Parcours
                                 </a>
+
                             </li>
 
 
-                            <!-- PROJETS -->
+                            <!-- MENU PROJETS -->
 
                             <li class="nav-item projets-menu">
 
@@ -114,7 +123,8 @@
                                     </a>
 
 
-                                    <a href="projets2.html">
+                                    <a href="projets2.html"
+                                       aria-current="page">
 
                                         <i class="bi bi-2-circle"></i>
 
@@ -128,18 +138,22 @@
 
 
                             <li class="nav-item">
+
                                 <a class="nav-link"
                                    href="contact.html">
                                     Contact
                                 </a>
+
                             </li>
 
 
                             <li class="nav-item">
+
                                 <a class="nav-link"
                                    href="veilletechnologique.html">
                                     Veille technologique
                                 </a>
+
                             </li>
 
                         </ul>
@@ -168,8 +182,11 @@
                         </h1>
 
                         <p>
-                            Les projets réalisés durant ma deuxième année
-                            de BTS SIO option SISR.
+                            Découvrez les projets réalisés durant ma
+                            deuxième année de BTS SIO option SISR,
+                            dans les domaines de l'administration
+                            systèmes et réseaux, de la sauvegarde
+                            et de la cybersécurité.
                         </p>
 
                         <div class="header-line"></div>
@@ -199,7 +216,8 @@
 
                         <p>
                             Retrouvez ici mes projets de deuxième année
-                            ainsi que mes réalisations en SISR.
+                            ainsi que les compétences techniques
+                            développées au cours de ma formation SISR.
                         </p>
 
                     </div>
@@ -208,13 +226,23 @@
                     <div class="projects-container">
 
 
-                        <!-- PROJET 1 -->
+                        <!-- =====================================
+                             PROJET AP5 - OMV ET RANCID
+                             ===================================== -->
 
-                        <article class="project-card coming-soon">
+                        <article class="project-card">
 
-                            <div class="coming-icon">
+                            <div class="project-image project-stage">
 
-                                <i class="bi bi-plus-lg"></i>
+                                <span class="project-number">
+                                    AP5
+                                </span>
+
+                                <div class="stage-icon">
+
+                                    <i class="bi bi-hdd-stack"></i>
+
+                                </div>
 
                             </div>
 
@@ -222,40 +250,121 @@
                             <div class="project-content">
 
                                 <div class="project-category">
-                                    PROJET
+                                    Administration systèmes et réseaux
                                 </div>
 
                                 <h3>
-                                    Nouveau projet
+                                    Solution de sauvegarde
+                                    OMV &amp; RANCID
                                 </h3>
 
                                 <p>
-                                    Cet espace sera utilisé pour présenter
-                                    un projet réalisé durant ma deuxième
-                                    année de BTS SIO SISR.
+                                    Dans le cadre du contexte professionnel
+                                    Menuimétal, nous avons mis en place
+                                    une solution de stockage et de
+                                    sauvegarde des configurations
+                                    des équipements réseau.
+                                </p>
+
+                                <p>
+                                    L'objectif de ce projet était
+                                    d'améliorer la disponibilité des
+                                    données et de faciliter la
+                                    sauvegarde des configurations
+                                    de l'infrastructure informatique.
+                                </p>
+
+                                <p>
+                                    <strong>Réalisations techniques :</strong>
+                                </p>
+
+                                <p>
+                                    • Déploiement de machines virtuelles
+                                    sous Proxmox VE.<br />
+
+                                    • Configuration d'un serveur NAS
+                                    OpenMediaVault avec un volume RAID 5.<br />
+
+                                    • Configuration des commutateurs
+                                    Cisco et HP.<br />
+
+                                    • Mise en place de RANCID pour
+                                    la sauvegarde des configurations
+                                    réseau.<br />
+
+                                    • Intégration des serveurs dans
+                                    GLPI et DNS.<br />
+
+                                    • Configuration et tests des
+                                    accès distants SSH.
+                                </p>
+
+                                <p>
+                                    <strong>Compétences mobilisées :</strong>
+                                    gestion du patrimoine informatique,
+                                    travail en mode projet et mise
+                                    à disposition de services informatiques.
+                                </p>
+
+                                <p>
+                                    <strong>Réalisation :</strong>
+                                    projet effectué en binôme.
                                 </p>
 
 
                                 <div class="project-tags">
 
-                                    <span>SISR</span>
-                                    <span>Réseaux</span>
-                                    <span>Administration système</span>
+                                    <span>Debian 13</span>
+                                    <span>Proxmox</span>
+                                    <span>OpenMediaVault</span>
+                                    <span>RANCID</span>
+                                    <span>RAID 5</span>
+                                    <span>Cisco</span>
+                                    <span>HP</span>
+                                    <span>VLAN</span>
+                                    <span>SSH</span>
+                                    <span>GLPI</span>
+                                    <span>DNS</span>
+                                    <span>TFTP</span>
 
                                 </div>
+
+
+                                <a class="project-button"
+                                   href="assets/pdf/AP5.pdf"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+
+                                    <i class="bi bi-file-earmark-pdf"></i>
+
+                                    Consulter le compte rendu
+
+                                    <i class="bi bi-arrow-right"></i>
+
+                                </a>
 
                             </div>
 
                         </article>
 
 
-                        <!-- PROJET 2 -->
+                        <!-- =====================================
+                             PROJET AP7 - JOURNALISATION
+                             ===================================== -->
 
-                        <article class="project-card coming-soon">
+                        <article class="project-card">
 
-                            <div class="coming-icon">
+                            <div class="project-image project-stage">
 
-                                <i class="bi bi-plus-lg"></i>
+                                <span class="project-number">
+                                    AP7
+                                </span>
+
+                                <div class="stage-icon">
+
+                                    <i class="bi bi-shield-check"></i>
+
+                                </div>
 
                             </div>
 
@@ -263,26 +372,100 @@
                             <div class="project-content">
 
                                 <div class="project-category">
-                                    À VENIR
+                                    Cybersécurité et supervision
                                 </div>
 
                                 <h3>
-                                    Nouveau projet
+                                    Mise en place d'une
+                                    journalisation centralisée
                                 </h3>
 
                                 <p>
-                                    Un nouvel espace pourra être ajouté ici
-                                    pour présenter une autre réalisation
-                                    de deuxième année.
+                                    Dans le cadre du contexte professionnel
+                                    Menuimétal, nous avons déployé une
+                                    infrastructure de centralisation
+                                    des journaux système afin
+                                    d'améliorer la traçabilité
+                                    des événements informatiques.
+                                </p>
+
+                                <p>
+                                    L'objectif de ce projet était
+                                    de faciliter l'analyse des
+                                    événements, la détection des
+                                    incidents et la surveillance
+                                    de l'infrastructure informatique.
+                                </p>
+
+                                <p>
+                                    <strong>Réalisations techniques :</strong>
+                                </p>
+
+                                <p>
+                                    • Analyse des journaux Linux
+                                    avec Systemd-journald et Journalctl.<br />
+
+                                    • Consultation des événements
+                                    sous Windows Server.<br />
+
+                                    • Installation et configuration
+                                    d'un serveur central Rsyslog.<br />
+
+                                    • Collecte des journaux provenant
+                                    des serveurs Linux.<br />
+
+                                    • Supervision du serveur avec
+                                    Nagios et NRPE.<br />
+
+                                    • Intégration du serveur dans
+                                    GLPI et DNS.<br />
+
+                                    • Vérification du fonctionnement
+                                    de la collecte des journaux.
+                                </p>
+
+                                <p>
+                                    <strong>Compétences mobilisées :</strong>
+                                    gestion du patrimoine informatique,
+                                    travail en mode projet,
+                                    supervision et mise à disposition
+                                    de services informatiques.
+                                </p>
+
+                                <p>
+                                    <strong>Réalisation :</strong>
+                                    projet effectué en binôme.
                                 </p>
 
 
                                 <div class="project-tags">
 
-                                    <span>SISR</span>
-                                    <span>Projet</span>
+                                    <span>Debian 13</span>
+                                    <span>Windows Server</span>
+                                    <span>Rsyslog</span>
+                                    <span>Journalctl</span>
+                                    <span>Nagios</span>
+                                    <span>NRPE</span>
+                                    <span>Proxmox</span>
+                                    <span>GLPI</span>
+                                    <span>DNS</span>
+                                    <span>Cybersécurité</span>
 
                                 </div>
+
+
+                                <a class="project-button"
+                                   href="assets/pdf/AP7.pdf"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+
+                                    <i class="bi bi-file-earmark-pdf"></i>
+
+                                    Consulter le compte rendu
+
+                                    <i class="bi bi-arrow-right"></i>
+
+                                </a>
 
                             </div>
 
@@ -309,6 +492,8 @@
 
         </main>
 
+
+        <!-- BOOTSTRAP JAVASCRIPT -->
 
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 

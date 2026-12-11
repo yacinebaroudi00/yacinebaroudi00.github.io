@@ -1,375 +1,217 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Portfolio de Baroudi Yacine - Étudiant en BTS SIO SISR" />
-    <meta name="author" content="Baroudi Yacine" />
+    <meta name="description"
+          content="Portfolio de Yacine Baroudi, étudiant en BTS SIO SISR.">
 
-    <title>Portfolio - Accueil</title>
+    <meta name="author" content="Yacine Baroudi">
 
-    <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+    <title>Yacine Baroudi | Portfolio</title>
 
-    <!-- Google Font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="icon" href="assets/favicon.ico">
 
-    <link
-        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@100;200;300;400;500;600;700;800;900&display=swap"
-        rel="stylesheet"
-    />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <!-- Bootstrap Icons -->
-    <link
-        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css"
-        rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
 
-    <!-- Bootstrap / CSS principal -->
-    <link href="css/styles.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+          rel="stylesheet">
 
-    <!-- CSS personnalisé ACCUEIL -->
-    <link href="css/acceuil.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css">
+
 </head>
 
+<body class="home-page">
 
-<body class="d-flex flex-column h-100">
+    <!-- NAVIGATION -->
 
-    <main class="flex-shrink-0">
+    <header class="header">
 
-        <!-- =====================================================
-             NAVIGATION
-        ====================================================== -->
+        <nav class="navigation container">
 
-        <nav class="navbar navbar-expand-lg navbar-light bg-white py-3">
+            <a href="index.html" class="logo">
+                Yacine Baroudi<span></span>
+            </a>
 
-            <div class="container px-5">
-
-                <!-- Logo -->
-                <a class="navbar-brand" href="index.html">
-                    <span class="fw-bolder text-primary">
-                        Portfolio Baroudi Yacine
-                    </span>
-                </a>
-
-
-                <!-- Menu mobile -->
-                <button
-                    class="navbar-toggler"
-                    type="button"
-                    data-bs-toggle="collapse"
-                    data-bs-target="#navbarSupportedContent"
-                    aria-controls="navbarSupportedContent"
-                    aria-expanded="false"
+            <button class="menu-toggle"
+                    id="menuToggle"
                     aria-label="Ouvrir le menu"
-                >
-                    <span class="navbar-toggler-icon"></span>
-                </button>
+                    aria-controls="navMenu"
+                    aria-expanded="false">
 
+                <i class="bi bi-list"></i>
 
-                <!-- Menu -->
-                <div
-                    class="collapse navbar-collapse"
-                    id="navbarSupportedContent"
-                >
+            </button>
 
-                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 small fw-bolder">
+            <ul class="nav-menu" id="navMenu">
 
-                        <li class="nav-item">
-                            <a class="nav-link active" href="index.html">
-                                Accueil
-                            </a>
-                        </li>
+                <li>
+                    <a href="index.html" class="active"
+                       aria-current="page">Accueil</a>
+                </li>
 
-                        <li class="nav-item">
-                            <a class="nav-link" href="resume.html">
-                                Parcours
-                            </a>
-                        </li>
+                <li>
+                    <a href="resume.html">Parcours</a>
+                </li>
 
-                        <li class="nav-item">
-                            <a class="nav-link" href="projects.html">
-                                Projets
-                            </a>
-                        </li>
+                <li>
+                    <a href="projects.html">Projets</a>
+                </li>
 
-                        <li class="nav-item">
-                            <a class="nav-link" href="contact.html">
-                                Contact
-                            </a>
-                        </li>
+                <li>
+                    <a href="veilletechnologique.html">Veille technologique</a>
+                </li>
 
-                        <li class="nav-item">
-                            <a class="nav-link" href="veilletechnologique.html">
-                                Veille technologique
-                            </a>
-                        </li>
+                <li>
+                    <a href="contact.html" class="nav-contact">Contact</a>
+                </li>
 
-                    </ul>
-
-                </div>
-
-            </div>
+            </ul>
 
         </nav>
 
+    </header>
 
 
-        <!-- =====================================================
-             HERO
-        ====================================================== -->
+    <main>
 
-        <section class="py-5">
+        <!-- PRÉSENTATION -->
 
-            <div class="container px-5 my-5">
+        <section class="hero">
 
-                <div class="row gx-5 align-items-center">
+            <div class="container hero-grid">
 
-                    <!-- TEXTE -->
-                    <div class="col-lg-7">
+                <div class="hero-content">
 
-                        <!-- Petit badge -->
-                        <div class="mb-3">
+                    <div class="student-badge">
+                        <span class="status-dot"></span>
+                        BTS SIO SISR · Deuxième année
+                    </div>
 
-                            <span
-                                class="badge"
-                                style="
-                                    background: linear-gradient(
-                                        135deg,
-                                        #243cff,
-                                        #d41472
-                                    );
-                                    color: white;
-                                    padding: 8px 14px;
-                                    border-radius: 20px;
-                                    font-weight: 700;
-                                "
-                            >
-                                INFORMATIQUE · SIO · SISR
-                            </span>
+                    <p class="intro">Bonjour, je suis</p>
 
-                        </div>
+                    <h1>
+                        Yacine
+                        <span>Baroudi.</span>
+                    </h1>
 
+                    <h2>Étudiant en informatique</h2>
 
-                        <!-- Petit titre -->
-                        <div class="fs-4 mb-2 text-muted">
-                            Portfolio
-                        </div>
+                    <p class="hero-description">
+                        Étudiant au lycée Léonard de Vinci,
+                        je me spécialise dans l'administration
+                        des systèmes, les réseaux informatiques
+                        et la cybersécurité.
+                    </p>
 
+                    <p class="hero-description">
+                        Bienvenue sur mon portfolio, où je présente
+                        mon parcours, mes expériences professionnelles
+                        et mes réalisations techniques.
+                    </p>
 
-                        <!-- Grand titre -->
-                        <h1 class="display-3 fw-bolder mb-4">
+                    <div class="hero-buttons">
 
-                            <span class="text-gradient">
-                                Étudiant en<br />
-                                BTS SIO
-                            </span>
+                        <a href="projects.html" class="button button-primary">
+                            Mes projets
+                            <i class="bi bi-arrow-up-right"></i>
+                        </a>
 
-                        </h1>
+                        <a href="CV/CVYACINE.pdf"
+                           class="button button-secondary"
+                           download>
 
+                            <i class="bi bi-download"></i>
+                            Télécharger mon CV
 
-                        <!-- Description -->
-                        <p class="lead text-muted mb-4">
-
-                            Bienvenue sur mon portfolio.
-                            Je suis étudiant en deuxième année de
-                            <strong>BTS SIO</strong>, spécialité
-                            <strong>SISR</strong>.
-
-                            <br /><br />
-
-                            Je m'intéresse particulièrement aux
-                            systèmes, aux réseaux, à l'administration
-                            informatique et à la cybersécurité.
-
-                        </p>
-
-
-                        <!-- Boutons -->
-                        <div class="d-flex flex-wrap gap-3">
-
-                            <a
-                                class="btn btn-primary px-4 py-3"
-                                href="resume.html"
-                            >
-
-                                <i class="bi bi-person-lines-fill me-2"></i>
-
-                                Parcours
-
-                            </a>
-
-
-                            <a
-                                class="btn btn-outline-dark px-4 py-3"
-                                href="projects.html"
-                            >
-
-                                <i class="bi bi-folder2-open me-2"></i>
-
-                                Projets
-
-                            </a>
-
-                        </div>
+                        </a>
 
                     </div>
 
+                    <div class="social-links">
+
+                        <a href="https://github.com/yacinebaroudi00"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="Mon profil GitHub">
+
+                            <i class="bi bi-github"></i>
+
+                        </a>
+
+                        <a href="contact.html"
+                           aria-label="Me contacter">
+
+                            <i class="bi bi-envelope"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
 
 
-                    <!-- COTE DROIT -->
-                    <div class="col-lg-5 mt-5 mt-lg-0">
+                <!-- ILLUSTRATION INFORMATIQUE -->
 
-                        <div class="text-center">
+                <div class="hero-visual">
 
-                            <!-- Carte futuriste -->
-                            <div
-                                class="card border-0 shadow-lg p-4"
-                                style="
-                                    border-radius: 30px !important;
-                                    background:
-                                    linear-gradient(
-                                        145deg,
-                                        rgba(36,60,255,0.08),
-                                        rgba(212,20,114,0.08)
-                                    );
-                                "
-                            >
+                    <div class="visual-card">
 
-                                <!-- Icône -->
-                                <div
-                                    class="mx-auto mb-4 d-flex align-items-center justify-content-center"
-                                    style="
-                                        width: 100px;
-                                        height: 100px;
-                                        border-radius: 30px;
-                                        background:
-                                        linear-gradient(
-                                            135deg,
-                                            #243cff,
-                                            #7928ca,
-                                            #d41472
-                                        );
-                                        color: white;
-                                        font-size: 45px;
-                                        box-shadow:
-                                        0 15px 40px
-                                        rgba(36,60,255,0.30);
-                                    "
-                                >
+                        <div class="visual-label">
+                            INFRASTRUCTURE & RÉSEAUX
+                        </div>
 
-                                    <i class="bi bi-pc-display"></i>
+                        <div class="network-visual">
 
-                                </div>
-
-
-                                <h2 class="fw-bolder mb-3">
-
-                                    SISR
-
-                                </h2>
-
-
-                                <p class="text-muted mb-4">
-
-                                    Solutions d'Infrastructure,
-                                    Systèmes et Réseaux
-
-                                </p>
-
-
-                                <!-- Petites compétences -->
-                                <div class="row g-3">
-
-                                    <div class="col-6">
-
-                                        <div class="p-3 rounded-4 bg-white shadow-sm">
-
-                                            <i
-                                                class="bi bi-hdd-network"
-                                                style="
-                                                    color:#243cff;
-                                                    font-size:25px;
-                                                "
-                                            ></i>
-
-                                            <div class="fw-bold mt-2">
-                                                Réseaux
-                                            </div>
-
-                                        </div>
-
-                                    </div>
-
-
-                                    <div class="col-6">
-
-                                        <div class="p-3 rounded-4 bg-white shadow-sm">
-
-                                            <i
-                                                class="bi bi-shield-lock"
-                                                style="
-                                                    color:#7928ca;
-                                                    font-size:25px;
-                                                "
-                                            ></i>
-
-                                            <div class="fw-bold mt-2">
-                                                Sécurité
-                                            </div>
-
-                                        </div>
-
-                                    </div>
-
-
-                                    <div class="col-6">
-
-                                        <div class="p-3 rounded-4 bg-white shadow-sm">
-
-                                            <i
-                                                class="bi bi-server"
-                                                style="
-                                                    color:#d41472;
-                                                    font-size:25px;
-                                                "
-                                            ></i>
-
-                                            <div class="fw-bold mt-2">
-                                                Systèmes
-                                            </div>
-
-                                        </div>
-
-                                    </div>
-
-
-                                    <div class="col-6">
-
-                                        <div class="p-3 rounded-4 bg-white shadow-sm">
-
-                                            <i
-                                                class="bi bi-terminal"
-                                                style="
-                                                    color:#00a6ff;
-                                                    font-size:25px;
-                                                "
-                                            ></i>
-
-                                            <div class="fw-bold mt-2">
-                                                Administration
-                                            </div>
-
-                                        </div>
-
-                                    </div>
-
-                                </div>
-
+                            <div class="network-node node-top">
+                                <i class="bi bi-cloud"></i>
                             </div>
+
+                            <div class="network-node node-left">
+                                <i class="bi bi-pc-display"></i>
+                            </div>
+
+                            <div class="network-node node-center">
+                                <i class="bi bi-server"></i>
+                            </div>
+
+                            <div class="network-node node-right">
+                                <i class="bi bi-shield-check"></i>
+                            </div>
+
+                            <div class="network-node node-bottom">
+                                <i class="bi bi-hdd-network"></i>
+                            </div>
+
+                            <div class="network-line line-vertical"></div>
+                            <div class="network-line line-horizontal"></div>
+
+                        </div>
+
+                        <div class="visual-caption">
+
+                            <h3>SISR</h3>
+
+                            <p>
+                                Solutions d'infrastructure,
+                                systèmes et réseaux
+                            </p>
+
+                        </div>
+
+                        <div class="tech-tags">
+
+                            <span>Linux</span>
+                            <span>Cisco</span>
+                            <span>Proxmox</span>
+                            <span>Windows Server</span>
 
                         </div>
 
@@ -382,114 +224,47 @@
         </section>
 
 
+        <!-- À PROPOS -->
 
-        <!-- =====================================================
-             A PROPOS DE MOI
-        ====================================================== -->
+        <section class="section about-section">
 
-        <section class="py-5 bg-light">
+            <div class="container about-grid">
 
-            <div class="container px-5">
+                <div class="section-heading">
 
-                <div class="row gx-5 justify-content-center">
+                    <span class="section-label">01 / PRÉSENTATION</span>
 
-                    <div class="col-lg-10">
+                    <h2>À propos<br>de <span>moi.</span></h2>
 
-                        <div class="text-center">
+                </div>
 
-                            <h2 class="display-5 fw-bolder mb-4">
+                <div class="about-content">
 
-                                <span class="text-gradient">
-                                    À propos de moi
-                                </span>
+                    <p>
+                        Actuellement en deuxième année de BTS Services
+                        Informatiques aux Organisations, option SISR,
+                        je développe mes connaissances dans les domaines
+                        de l'administration informatique, des réseaux,
+                        de la virtualisation et de la sécurité.
+                    </p>
 
-                            </h2>
+                    <p>
+                        Ma formation me permet de mettre en pratique
+                        ces connaissances à travers différents projets
+                        techniques et des expériences professionnelles.
+                    </p>
 
+                    <p>
+                        Mon stage chez Safran m'a notamment permis
+                        de découvrir le fonctionnement d'un service
+                        informatique en entreprise et de participer
+                        à la maintenance des postes de travail.
+                    </p>
 
-                            <p class="lead text-muted mb-4">
-
-                                Je suis étudiant en deuxième année de
-                                BTS SIO au lycée Léonard De Vinci.
-
-                                Je suis spécialisé dans l'option
-                                <strong>SISR</strong>
-                                (Solutions d'Infrastructure,
-                                Systèmes et Réseaux).
-
-                            </p>
-
-
-                            <p class="text-muted">
-
-                                Au cours de ma formation, j'ai pu
-                                développer des compétences en
-                                installation et configuration de
-                                systèmes, administration réseau,
-                                virtualisation, maintenance informatique
-                                et cybersécurité.
-
-                            </p>
-
-
-                            <!-- Réseaux sociaux -->
-
-                            <div class="d-flex justify-content-center gap-4 mt-4">
-
-                                <a
-                                    href="#"
-                                    class="text-decoration-none"
-                                    title="Twitter"
-                                >
-
-                                    <i
-                                        class="bi bi-twitter"
-                                        style="
-                                            font-size: 28px;
-                                            color:#243cff;
-                                        "
-                                    ></i>
-
-                                </a>
-
-
-                                <a
-                                    href="#"
-                                    class="text-decoration-none"
-                                    title="LinkedIn"
-                                >
-
-                                    <i
-                                        class="bi bi-linkedin"
-                                        style="
-                                            font-size: 28px;
-                                            color:#7928ca;
-                                        "
-                                    ></i>
-
-                                </a>
-
-
-                                <a
-                                    href="https://github.com/"
-                                    class="text-decoration-none"
-                                    title="GitHub"
-                                >
-
-                                    <i
-                                        class="bi bi-github"
-                                        style="
-                                            font-size: 28px;
-                                            color:#d41472;
-                                        "
-                                    ></i>
-
-                                </a>
-
-                            </div>
-
-                        </div>
-
-                    </div>
+                    <a href="resume.html" class="text-link">
+                        Découvrir mon parcours
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
 
                 </div>
 
@@ -498,194 +273,187 @@
         </section>
 
 
+        <!-- PROJETS -->
 
-        <!-- =====================================================
-             NAVIGATION RAPIDE
-        ====================================================== -->
+        <section class="section projects-section">
 
-        <section class="py-5">
+            <div class="container">
 
-            <div class="container px-5">
+                <div class="section-heading">
 
-                <div class="text-center mb-5">
+                    <span class="section-label">02 / RÉALISATIONS</span>
 
-                    <h2 class="fw-bolder">
+                    <h2>Mes derniers <span>projets.</span></h2>
 
-                        <span class="text-gradient">
-                            Explorer mon portfolio
-                        </span>
-
-                    </h2>
-
-                    <p class="text-muted">
-                        Découvrez mon parcours, mes projets et ma veille
-                        technologique.
+                    <p>
+                        Découvrez mes réalisations techniques
+                        de deuxième année.
                     </p>
 
                 </div>
 
+                <div class="projects-grid">
 
-                <div class="row gx-4 gy-4">
+                    <!-- AP5 -->
 
+                    <article class="project-card">
 
-                    <!-- PARCOURS -->
+                        <div class="project-card-header">
 
-                    <div class="col-md-4">
-
-                        <a
-                            href="resume.html"
-                            class="text-decoration-none"
-                        >
-
-                            <div class="card h-100 p-4 text-center">
-
-                                <div
-                                    class="mx-auto mb-3 d-flex align-items-center justify-content-center"
-                                    style="
-                                        width:70px;
-                                        height:70px;
-                                        border-radius:20px;
-                                        background:
-                                        linear-gradient(
-                                            135deg,
-                                            #243cff,
-                                            #7928ca
-                                        );
-                                        color:white;
-                                        font-size:30px;
-                                    "
-                                >
-
-                                    <i class="bi bi-person-vcard"></i>
-
-                                </div>
-
-
-                                <h3 class="fw-bold text-dark">
-                                    Mon parcours
-                                </h3>
-
-
-                                <p class="text-muted mb-0">
-
-                                    Découvrez ma formation,
-                                    mes expériences et mes compétences.
-
-                                </p>
-
+                            <div class="project-icon">
+                                <i class="bi bi-hdd-stack"></i>
                             </div>
 
+                            <span class="project-number">AP5</span>
+
+                        </div>
+
+                        <span class="project-category">
+                            SYSTÈMES ET RÉSEAUX
+                        </span>
+
+                        <h3>Solution de sauvegarde OMV & RANCID</h3>
+
+                        <p>
+                            Mise en place d'une solution de stockage
+                            et de sauvegarde automatisée des données
+                            et des configurations réseau.
+                        </p>
+
+                        <div class="tech-tags">
+
+                            <span>OpenMediaVault</span>
+                            <span>RANCID</span>
+                            <span>RAID 5</span>
+                            <span>Rsync</span>
+
+                        </div>
+
+                        <a href="projets2.html" class="text-link">
+                            Découvrir le projet
+                            <i class="bi bi-arrow-up-right"></i>
                         </a>
 
-                    </div>
+                    </article>
 
 
+                    <!-- AP7 -->
 
-                    <!-- PROJETS -->
+                    <article class="project-card">
 
-                    <div class="col-md-4">
+                        <div class="project-card-header">
 
-                        <a
-                            href="projects.html"
-                            class="text-decoration-none"
-                        >
-
-                            <div class="card h-100 p-4 text-center">
-
-                                <div
-                                    class="mx-auto mb-3 d-flex align-items-center justify-content-center"
-                                    style="
-                                        width:70px;
-                                        height:70px;
-                                        border-radius:20px;
-                                        background:
-                                        linear-gradient(
-                                            135deg,
-                                            #7928ca,
-                                            #d41472
-                                        );
-                                        color:white;
-                                        font-size:30px;
-                                    "
-                                >
-
-                                    <i class="bi bi-folder2-open"></i>
-
-                                </div>
-
-
-                                <h3 class="fw-bold text-dark">
-                                    Mes projets
-                                </h3>
-
-
-                                <p class="text-muted mb-0">
-
-                                    Consultez mes différents travaux
-                                    réalisés durant le BTS SIO.
-
-                                </p>
-
+                            <div class="project-icon purple">
+                                <i class="bi bi-shield-check"></i>
                             </div>
 
+                            <span class="project-number">AP7</span>
+
+                        </div>
+
+                        <span class="project-category">
+                            CYBERSÉCURITÉ ET SUPERVISION
+                        </span>
+
+                        <h3>Journalisation centralisée</h3>
+
+                        <p>
+                            Centralisation des journaux Linux et Windows,
+                            supervision des services et analyse des
+                            événements d'une infrastructure informatique.
+                        </p>
+
+                        <div class="tech-tags">
+
+                            <span>Rsyslog</span>
+                            <span>Nagios</span>
+                            <span>NXLog</span>
+                            <span>NRPE</span>
+
+                        </div>
+
+                        <a href="projets2.html" class="text-link">
+                            Découvrir le projet
+                            <i class="bi bi-arrow-up-right"></i>
                         </a>
 
+                    </article>
+
+                </div>
+
+                <div class="all-projects">
+
+                    <a href="projects.html" class="button button-secondary">
+                        Voir tous mes projets
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- VEILLE TECHNOLOGIQUE -->
+
+        <section class="section">
+
+            <div class="container">
+
+                <div class="watch-card">
+
+                    <div class="watch-icon">
+                        <i class="bi bi-headset-vr"></i>
                     </div>
 
+                    <div class="watch-content">
 
+                        <span class="section-label">
+                            03 / VEILLE TECHNOLOGIQUE
+                        </span>
 
-                    <!-- VEILLE -->
+                        <h2>La réalité virtuelle</h2>
 
-                    <div class="col-md-4">
+                        <p>
+                            Découvrez ma veille technologique sur
+                            les casques de réalité virtuelle,
+                            leurs évolutions et leurs usages.
+                        </p>
 
-                        <a
-                            href="veilletechnologique.html"
-                            class="text-decoration-none"
-                        >
-
-                            <div class="card h-100 p-4 text-center">
-
-                                <div
-                                    class="mx-auto mb-3 d-flex align-items-center justify-content-center"
-                                    style="
-                                        width:70px;
-                                        height:70px;
-                                        border-radius:20px;
-                                        background:
-                                        linear-gradient(
-                                            135deg,
-                                            #d41472,
-                                            #ff5f9e
-                                        );
-                                        color:white;
-                                        font-size:30px;
-                                    "
-                                >
-
-                                    <i class="bi bi-cpu"></i>
-
-                                </div>
-
-
-                                <h3 class="fw-bold text-dark">
-                                    Veille technologique
-                                </h3>
-
-
-                                <p class="text-muted mb-0">
-
-                                    Découvrez ma veille sur les
-                                    casques VR et les nouvelles technologies.
-
-                                </p>
-
-                            </div>
-
+                        <a href="veilletechnologique.html" class="text-link">
+                            Consulter ma veille
+                            <i class="bi bi-arrow-right"></i>
                         </a>
 
                     </div>
 
                 </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+
+        <section class="section contact-section">
+
+            <div class="container">
+
+                <span class="section-label">04 / CONTACT</span>
+
+                <h2>Restons en <span>contact.</span></h2>
+
+                <p>
+                    Une question concernant mon parcours ou mes projets ?
+                    N'hésitez pas à me contacter.
+                </p>
+
+                <a href="contact.html" class="button button-primary">
+                    <i class="bi bi-envelope"></i>
+                    Me contacter
+                </a>
 
             </div>
 
@@ -694,61 +462,76 @@
     </main>
 
 
+    <!-- FOOTER -->
 
-    <!-- =====================================================
-         FOOTER
-    ====================================================== -->
+    <footer class="footer">
 
-    <footer class="py-4 mt-auto">
+        <div class="container footer-content">
 
-        <div class="container px-5">
+            <div>
 
-            <div
-                class="d-flex flex-column flex-sm-row
-                       align-items-center justify-content-between"
-            >
+                <a href="index.html" class="logo">
+                    Yacine<span>.</span>
+                </a>
 
-                <div class="small text-muted">
-
-                    Portfolio © Baroudi Yacine
-
-                </div>
-
-
-                <div class="small">
-
-                    <a href="#">
-                        Privacy
-                    </a>
-
-                    <span class="mx-1">·</span>
-
-                    <a href="#">
-                        Terms
-                    </a>
-
-                    <span class="mx-1">·</span>
-
-                    <a href="contact.html">
-                        Contact
-                    </a>
-
-                </div>
+                <p>BTS SIO SISR — Portfolio étudiant</p>
 
             </div>
+
+            <p class="copyright">
+                © 2026 Yacine Baroudi
+            </p>
+
+            <a href="https://github.com/yacinebaroudi00"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="GitHub">
+
+                <i class="bi bi-github"></i>
+
+            </a>
 
         </div>
 
     </footer>
 
 
+    <!-- MENU MOBILE -->
 
-    <!-- =====================================================
-         BOOTSTRAP JAVASCRIPT
-    ====================================================== -->
+    <script>
 
-    <script
-        src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js">
+        const menuToggle = document.getElementById("menuToggle");
+        const navMenu = document.getElementById("navMenu");
+
+        menuToggle.addEventListener("click", () => {
+
+            const isOpen = navMenu.classList.toggle("open");
+
+            menuToggle.setAttribute("aria-expanded", isOpen);
+            menuToggle.setAttribute(
+                "aria-label",
+                isOpen ? "Fermer le menu" : "Ouvrir le menu"
+            );
+
+            menuToggle.innerHTML = isOpen
+                ? '<i class="bi bi-x-lg"></i>'
+                : '<i class="bi bi-list"></i>';
+
+        });
+
+        navMenu.querySelectorAll("a").forEach(link => {
+
+            link.addEventListener("click", () => {
+
+                navMenu.classList.remove("open");
+                menuToggle.setAttribute("aria-expanded", "false");
+                menuToggle.setAttribute("aria-label", "Ouvrir le menu");
+                menuToggle.innerHTML = '<i class="bi bi-list"></i>';
+
+            });
+
+        });
+
     </script>
 
 </body>
